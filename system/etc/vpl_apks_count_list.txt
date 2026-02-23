@@ -1,0 +1,2 @@
+/system/preload/SecMemo3/SecMemo3.apk
+/system/preload/SecCalculator_M/SecCalculator_M.apk
